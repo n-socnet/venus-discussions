@@ -1,0 +1,5 @@
+{
+  "origins": ["https://venus.n-socnet.io"],
+  "originsRegex": ["^http://localhost:[0-9]+$"],
+  "defaultCommentOrder": "oldest"
+}

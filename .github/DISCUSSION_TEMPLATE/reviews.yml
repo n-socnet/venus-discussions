@@ -1,0 +1,57 @@
+title: "Review: "
+labels: ["review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A review is your honest read of a whole page: what works and what does not. The atlas owner reads every review. This discussion is public.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page are you reviewing?
+      options:
+        - Whole atlas
+        - Home
+        - Jacque Fresco (biography)
+        - Circular cities
+        - Modern era and AI
+        - Future AI
+        - Film companion
+        - Zeitgeist (2007)
+        - Zeitgeist: Addendum
+        - Zeitgeist: Moving Forward
+        - Roxanne Meadows and the RBE on film
+        - The 2011 split
+    validations:
+      required: true
+  - type: textarea
+    id: works
+    attributes:
+      label: What works
+      description: What was clear, useful or well supported?
+    validations:
+      required: true
+  - type: textarea
+    id: doesnt
+    attributes:
+      label: What does not work
+      description: What was unclear, unsupported or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links or documents behind your points. Leave blank if it is your own impression.
+  - type: input
+    id: credit
+    attributes:
+      label: Name for credit (optional)
+      description: Leave blank to stay uncredited.
+  - type: checkboxes
+    id: guidelines
+    attributes:
+      label: Guidelines
+      options:
+        - label: I have read the code of conduct, and I understand this discussion is public.
+          required: true

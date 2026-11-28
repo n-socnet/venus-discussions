@@ -1,0 +1,82 @@
+title: "Proposal: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. The atlas owner reads every proposal. Nothing you write here changes the website directly; the owner makes all site changes and credits adopted ideas on the Community record. This discussion is public.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence saying what you are proposing.
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page is this about?
+      options:
+        - Whole atlas
+        - Home
+        - Jacque Fresco (biography)
+        - Circular cities
+        - Modern era and AI
+        - Future AI
+        - Film companion
+        - Zeitgeist (2007)
+        - Zeitgeist: Addendum
+        - Zeitgeist: Moving Forward
+        - Roxanne Meadows and the RBE on film
+        - The 2011 split
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which section or sentence?
+      description: A heading, or a few words from the sentence. Leave blank if it is about the whole page.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current text or problem
+      description: What does the atlas say now, and what is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: What would you change, add or remove? Write it as you would like it to read.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links, books or documents that support your proposal. If it is your own idea, say so.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of proposal is it?
+      options:
+        - Historical correction
+        - Student-expansion idea
+        - Design or accessibility
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for credit (optional)
+      description: Leave blank to stay uncredited.
+  - type: checkboxes
+    id: guidelines
+    attributes:
+      label: Guidelines
+      options:
+        - label: I have read the code of conduct, and I understand this discussion is public.
+          required: true
