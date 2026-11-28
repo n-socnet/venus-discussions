@@ -2,7 +2,7 @@
 
 This public repository holds the discussion for the **Venus Project Atlas**, an independent student archive and study site about The Venus Project, the Zeitgeist films and a student expansion on decentralized AI. It contains **no site code**. Only the atlas owner edits the website.
 
-The atlas is planned for https://venus.n-socnet.io. It is not an official Venus Project site.
+The atlas lives at https://venus.n-socnet.io. It is not an official Venus Project site.
 
 ## How to take part
 
