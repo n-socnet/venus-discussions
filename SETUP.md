@@ -22,6 +22,8 @@ These steps are yours to do; an AI agent only prepared the files. Each value you
 
 GitHub attaches a form template to the category whose slug matches the file name, so `proposals.yml` and `reviews.yml` only work if those two categories have the slugs `proposals` and `reviews`. Delete or rename GitHub's default categories so these five remain.
 
+3. Open **Issues → Labels** (or `https://github.com/n-socnet/venus-discussions/labels`) and create two labels named exactly `proposal` and `review`. The two forms apply them to new posts, and GitHub skips a label that does not exist.
+
 ## 3. Install the giscus app
 
 1. Open https://github.com/apps/giscus and choose **Install**.
